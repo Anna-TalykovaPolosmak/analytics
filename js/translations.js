@@ -140,7 +140,7 @@ const translations = {
         footer_contact: "Контакти",
         footer_contacts: "Контакти",
         footer_location: "📍 Київ, Україна",
-        footer_email: "📧 info@datainsight.ua",
+        footer_email: "📧 info@datainsight-bi.com",
         footer_phone: "📞 +380 (99) 796-79-70",
         footer_rights: "Всі права захищені."
     },
@@ -282,7 +282,7 @@ const translations = {
         footer_contact: "Contact",
         footer_contacts: "Contacts",
         footer_location: "📍 Kyiv, Ukraine",
-        footer_email: "📧 info@datainsight.ua",
+        footer_email: "📧 info@datainsight-bi.com",
         footer_phone: "📞 +380 (99) 796-79-70",
         footer_rights: "All rights reserved."
     },
@@ -424,7 +424,7 @@ const translations = {
         footer_contact: "Contact",
         footer_contacts: "Contacts",
         footer_location: "📍 Paris, France",
-        footer_email: "📧 info@datainsight.fr",
+        footer_email: "📧 contact@datainsight-bi.com",
         footer_phone: "📞 +33 (7) 66 49 78 52",
         footer_rights: "Tous droits réservés."
     }
