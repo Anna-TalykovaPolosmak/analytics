@@ -4,9 +4,9 @@
 
 // ВАЖНО: Замените эти значения на свои из EmailJS Dashboard
 // Подробная инструкция в файле EMAILJS_SETUP.md
-const EMAILJS_SERVICE_ID = 'your_service_id';      // ID сервиса EmailJS
-const EMAILJS_TEMPLATE_ID = 'your_template_id';    // ID шаблона письма
-const EMAILJS_PUBLIC_KEY = 'your_public_key';      // Публичный ключ
+const EMAILJS_SERVICE_ID = 'service_abc1234';      // ID сервиса EmailJS
+const EMAILJS_TEMPLATE_ID = 'template_xyz5678';    // ID шаблона письма
+const EMAILJS_PUBLIC_KEY = '8ZlFQ9Y8R0SnRkaBK';      // Публичный ключ
 
 // ==========================================
 // LANGUAGE SYSTEM
