@@ -424,7 +424,7 @@ const translations = {
         footer_contact: "Contact",
         footer_contacts: "Contacts",
         footer_location: "📍 Paris, France",
-        footer_email: "📧 contact@datainsight-bi.com",
+        footer_email: "📧 info@datainsight-bi.com",
         footer_phone: "📞 +33 (7) 66 49 78 52",
         footer_rights: "Tous droits réservés."
     }
