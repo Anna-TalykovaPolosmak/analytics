@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Перегляд Favicon - DataInsight Pro</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #1a2332;
+            color: #e8edf2;
+            padding: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #4fc3c3;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .preview-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        .preview-box {
+            background: rgba(79, 195, 195, 0.05);
+            border: 2px solid rgba(79, 195, 195, 0.2);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .preview-box:hover {
+            border-color: rgba(79, 195, 195, 0.5);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(79, 195, 195, 0.2);
+        }
+        .preview-box.recommended {
+            border-color: #d4a574;
+            background: rgba(212, 165, 116, 0.08);
+        }
+        .recommended-badge {
+            display: inline-block;
+            background: #d4a574;
+            color: #1a2332;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        .preview-box h2 {
+            color: #4fc3c3;
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+        .icon-display {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 1rem 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 150px;
+        }
+        .icon-display img {
+            width: 128px;
+            height: 128px;
+        }
+        .sizes {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        .size-preview {
+            background: white;
+            padding: 0.5rem;
+            border-radius: 5px;
+        }
+        .size-preview img {
+            display: block;
+        }
+        .description {
+            color: #8b9cb3;
+            margin-top: 1rem;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+        .note {
+            background: rgba(212, 165, 116, 0.1);
+            border: 1px solid rgba(212, 165, 116, 0.3);
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            color: #d4a574;
+        }
+        .note h3 {
+            margin-top: 0;
+            color: #d4a574;
+        }
+        code {
+            background: rgba(79, 195, 195, 0.1);
+            padding: 0.2rem 0.5rem;
+            border-radius: 3px;
+            color: #4fc3c3;
+        }
+        @media (max-width: 768px) {
+            body {
+                padding: 1.5rem;
+            }
+            .preview-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>🎨 Оберіть Favicon для DataInsight Pro</h1>
+    
+    <div class="preview-container">
+        <!-- Варіант 1: DI Літери -->
+        <div class="preview-box recommended">
+            <span class="recommended-badge">⭐ НОВИЙ</span>
+            <h2>📝 Варіант 1: Літери "DI"</h2>
+            
+            <div class="icon-display">
+                <img src="favicon-DI.svg" alt="Favicon DI">
+            </div>
+            
+            <p class="description">
+                Мінімалістичний дизайн з ініціалами <strong>DataInsight</strong>. 
+                Бірюзовий градієнт на темному фоні. Чітко і лаконічно.
+            </p>
+            
+            <div class="sizes">
+                <div class="size-preview">
+                    <img src="favicon-DI.svg" width="16" height="16" alt="16x16">
+                    <div style="font-size: 10px; color: #333;">16px</div>
+                </div>
+                <div class="size-preview">
+                    <img src="favicon-DI.svg" width="32" height="32" alt="32x32">
+                    <div style="font-size: 10px; color: #333;">32px</div>
+                </div>
+                <div class="size-preview">
+                    <img src="favicon-DI.svg" width="64" height="64" alt="64x64">
+                    <div style="font-size: 10px; color: #333;">64px</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Варіант 2: DP Літери -->
+        <div class="preview-box">
+            <h2>📝 Варіант 2: Літери "DP"</h2>
+            
+            <div class="icon-display">
+                <img src="favicon.svg" alt="Favicon DP">
+            </div>
+            
+            <p class="description">
+                Ініціали <strong>DataInsight Pro</strong>. 
+                Бірюзовий градієнт на темному фоні.
+            </p>
+            
+            <div class="sizes">
+                <div class="size-preview">
+                    <img src="favicon.svg" width="16" height="16" alt="16x16">
+                    <div style="font-size: 10px; color: #333;">16px</div>
+                </div>
+                <div class="size-preview">
+                    <img src="favicon.svg" width="32" height="32" alt="32x32">
+                    <div style="font-size: 10px; color: #333;">32px</div>
+                </div>
+                <div class="size-preview">
+                    <img src="favicon.svg" width="64" height="64" alt="64x64">
+                    <div style="font-size: 10px; color: #333;">64px</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Варіант 3: Графік -->
+        <div class="preview-box">
+            <h2>📊 Варіант 3: Графік</h2>
+            
+            <div class="icon-display">
+                <img src="favicon-chart.svg" alt="Favicon Chart">
+            </div>
+            
+            <p class="description">
+                Іконка з діаграмою та трендом. 
+                Відображає бізнес-аналітику та зростання. 
+                Золота лінія тренду на бірюзових стовпчиках.
+            </p>
+            
+            <div class="sizes">
+                <div class="size-preview">
+                    <img src="favicon-chart.svg" width="16" height="16" alt="16x16">
+                    <div style="font-size: 10px; color: #333;">16px</div>
+                </div>
+                <div class="size-preview">
+                    <img src="favicon-chart.svg" width="32" height="32" alt="32x32">
+                    <div style="font-size: 10px; color: #333;">32px</div>
+                </div>
+                <div class="size-preview">
+                    <img src="favicon-chart.svg" width="64" height="64" alt="64x64">
+                    <div style="font-size: 10px; color: #333;">64px</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="note">
+        <h3>📌 Як використовувати:</h3>
+        <ol>
+            <li>Оберіть favicon який вам більше подобається</li>
+            <li>Перейменуйте обраний файл на просто <code>favicon.svg</code></li>
+            <li>Скопіюйте у корінь проекту (поруч з index.html)</li>
+            <li>Додайте у <code>&lt;head&gt;</code> секцію index.html:
+                <pre style="background: rgba(79, 195, 195, 0.1); padding: 1rem; border-radius: 5px; margin-top: 0.5rem; overflow-x: auto;"><code>&lt;link rel="icon" type="image/svg+xml" href="favicon.svg"&gt;
+&lt;link rel="apple-touch-icon" sizes="180x180" href="favicon.svg"&gt;
+&lt;meta name="theme-color" content="#4fc3c3"&gt;</code></pre>
+            </li>
+            <li>Відправте на GitHub: <code>git add favicon.svg index.html && git commit -m "Add favicon" && git push</code></li>
+        </ol>
+        <p style="margin-top: 1rem; margin-bottom: 0;">
+            ✨ Детальна інструкція у файлі <code>FAVICON_SETUP.md</code>
+        </p>
+    </div>
+</body>
+</html>
